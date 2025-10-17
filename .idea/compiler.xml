@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+      </profile>
+      <profile name="Annotation profile for psi-java" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="D:/project/repository/org/projectlombok/lombok/1.18.20/lombok-1.18.20.jar" />
+          <entry name="D:/project/repository/org/projectlombok/lombok-mapstruct-binding/0.2.0/lombok-mapstruct-binding-0.2.0.jar" />
+          <entry name="D:/project/repository/org/mapstruct/mapstruct-processor/1.5.3.Final/mapstruct-processor-1.5.3.Final.jar" />
+        </processorPath>
+        <module name="psi-sample-captcha" />
+        <module name="psi-apis" />
+        <module name="psi-j1-sysconfig" />
+        <module name="psi-oauth2" />
+        <module name="psi-domain" />
+        <module name="psi-sample-cpp" />
+        <module name="psi-gateway" />
+        <module name="psi-login" />
+        <module name="psi-j1-homepage" />
+        <module name="psi-common" />
+        <module name="psi-doc" />
+        <module name="psi-sample" />
+        <module name="psi-sample-seata" />
+        <module name="psi-sample-rmq" />
+        <module name="psi-sample-ws" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="psi-apis (1)" target="1.8" />
+      <module name="psi-apis (2)" target="1.8" />
+      <module name="psi-common (1)" target="1.8" />
+      <module name="psi-common (2)" target="1.8" />
+      <module name="psi-doc (1)" target="1.8" />
+      <module name="psi-doc (2)" target="1.8" />
+      <module name="psi-domain (1)" target="1.8" />
+      <module name="psi-domain (2)" target="1.8" />
+      <module name="psi-gateway (1)" target="1.8" />
+      <module name="psi-gateway (2)" target="1.8" />
+      <module name="psi-j1-homepage (1)" target="1.8" />
+      <module name="psi-j1-sysconfig (1)" target="1.8" />
+      <module name="psi-java (1)" target="1.8" />
+      <module name="psi-java (2)" target="1.8" />
+      <module name="psi-login (1)" target="1.8" />
+      <module name="psi-login (2)" target="1.8" />
+      <module name="psi-oauth2 (1)" target="1.8" />
+      <module name="psi-oauth2 (2)" target="1.8" />
+      <module name="psi-sample (1)" target="1.8" />
+      <module name="psi-sample-captcha (1)" target="1.8" />
+      <module name="psi-sample-cpp (1)" target="1.8" />
+      <module name="psi-sample-rmq (1)" target="1.8" />
+      <module name="psi-sample-seata (1)" target="1.8" />
+      <module name="psi-sample-ws (1)" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="psi-apis" options="-parameters" />
+      <module name="psi-apis (1)" options="-parameters" />
+      <module name="psi-apis (2)" options="-parameters" />
+      <module name="psi-common" options="-parameters" />
+      <module name="psi-common (1)" options="-parameters" />
+      <module name="psi-common (2)" options="-parameters" />
+      <module name="psi-doc" options="-parameters" />
+      <module name="psi-doc (1)" options="-parameters" />
+      <module name="psi-doc (2)" options="-parameters" />
+      <module name="psi-domain" options="-parameters" />
+      <module name="psi-domain (1)" options="-parameters" />
+      <module name="psi-domain (2)" options="-parameters" />
+      <module name="psi-gateway" options="-parameters" />
+      <module name="psi-gateway (1)" options="-parameters" />
+      <module name="psi-gateway (2)" options="-parameters" />
+      <module name="psi-j1-homepage" options="-parameters" />
+      <module name="psi-j1-homepage (1)" options="-parameters" />
+      <module name="psi-j1-sysconfig" options="-parameters" />
+      <module name="psi-j1-sysconfig (1)" options="-parameters" />
+      <module name="psi-java" options="-parameters" />
+      <module name="psi-java (1)" options="-parameters" />
+      <module name="psi-java (2)" options="-parameters" />
+      <module name="psi-login" options="-parameters" />
+      <module name="psi-login (1)" options="-parameters" />
+      <module name="psi-login (2)" options="-parameters" />
+      <module name="psi-oauth2" options="-parameters" />
+      <module name="psi-oauth2 (1)" options="-parameters" />
+      <module name="psi-oauth2 (2)" options="-parameters" />
+      <module name="psi-sample" options="-parameters" />
+      <module name="psi-sample (1)" options="-parameters" />
+      <module name="psi-sample-captcha" options="-parameters" />
+      <module name="psi-sample-captcha (1)" options="-parameters" />
+      <module name="psi-sample-cpp" options="-parameters" />
+      <module name="psi-sample-cpp (1)" options="-parameters" />
+      <module name="psi-sample-rmq" options="-parameters" />
+      <module name="psi-sample-rmq (1)" options="-parameters" />
+      <module name="psi-sample-seata" options="-parameters" />
+      <module name="psi-sample-seata (1)" options="-parameters" />
+      <module name="psi-sample-ws" options="-parameters" />
+      <module name="psi-sample-ws (1)" options="-parameters" />
+    </option>
+  </component>
+</project>

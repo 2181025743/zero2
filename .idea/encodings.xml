@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-apis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-doc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-login/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-oauth2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-sample-captcha/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-sample-cpp/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-sample-rmq/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-sample-seata/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-sample-ws/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/psi-sample/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-arch-java-sample-345886d067382568b5cd4f6a95ae50243abc7a1f/psi-java/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-apis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-doc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-j1-homepage/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-j1-sysconfig/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-login/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/psi-oauth2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one-12psi-j1-74cd3b03ca6c9ca43ae248fc80e92de440fdd2d4/psi-java/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-apis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-doc/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-j1-homepage/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-j1-sysconfig/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-login/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-oauth2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-sample-captcha/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-sample-cpp/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-sample-rmq/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-sample-seata/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-sample-ws/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/psi-sample/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/zero-one/psi-java/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
