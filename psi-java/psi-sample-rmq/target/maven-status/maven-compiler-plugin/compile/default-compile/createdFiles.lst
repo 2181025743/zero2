@@ -1,0 +1,4 @@
+com\zeroone\star\rmq\RmqApplication.class
+com\zeroone\star\rmq\comp\RpMsgComponent.class
+com\zeroone\star\rmq\controller\RmqController.class
+com\zeroone\star\rmq\config\SwaggerConfig.class

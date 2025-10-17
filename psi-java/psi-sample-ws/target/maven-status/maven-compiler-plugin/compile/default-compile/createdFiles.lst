@@ -1,0 +1,5 @@
+com\zeroone\star\ws\config\WebSocketConfig.class
+com\zeroone\star\ws\WsApplication.class
+com\zeroone\star\ws\config\SpringContextHolder.class
+com\zeroone\star\ws\service\ChatServer.class
+com\zeroone\star\ws\comp\RmqListenComponent.class

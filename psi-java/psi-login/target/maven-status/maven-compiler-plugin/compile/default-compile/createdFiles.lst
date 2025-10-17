@@ -1,0 +1,13 @@
+com\zeroone\star\login\config\ComponentInit.class
+com\zeroone\star\login\controller\LoginController.class
+com\zeroone\star\login\mapper\MenuMapper.class
+com\zeroone\star\login\service\impl\MenuServiceImpl.class
+com\zeroone\star\login\config\MyBaitsInit.class
+com\zeroone\star\login\fallback\OauthServiceFallbackFactory.class
+com\zeroone\star\login\service\impl\MenuTreeNodMapper.class
+com\zeroone\star\login\service\impl\OauthServiceImpl.class
+com\zeroone\star\login\entity\Menu.class
+com\zeroone\star\login\config\SwaggerConfig.class
+com\zeroone\star\login\LoginApplication.class
+com\zeroone\star\login\service\IMenuService.class
+com\zeroone\star\login\service\OauthService.class

@@ -1,0 +1,5 @@
+com\zeroone\star\seata\SeataApplication.class
+com\zeroone\star\seata\config\SwaggerConfig.class
+com\zeroone\star\seata\controller\SeataController.class
+com\zeroone\star\seata\service\impl\TransServiceImpl.class
+com\zeroone\star\seata\service\ITransService.class

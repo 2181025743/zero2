@@ -1,0 +1,6 @@
+com\zeroone\star\sysconfig\SysconfigApplication.class
+com\zeroone\star\sysconfig\controller\HelloController.class
+com\zeroone\star\sysconfig\config\MpConfig$1.class
+com\zeroone\star\sysconfig\config\SwaggerConfig.class
+com\zeroone\star\sysconfig\config\MpConfig.class
+com\zeroone\star\sysconfig\config\GlobalExceptionHandler.class

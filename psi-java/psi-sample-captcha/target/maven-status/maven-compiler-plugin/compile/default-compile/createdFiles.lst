@@ -1,0 +1,3 @@
+com\zeroone\star\captcha\CaptchaApplication.class
+com\zeroone\star\captcha\controller\TestUseCaptchaController.class
+com\zeroone\star\captcha\service\CaptchaCacheServiceRedisImpl.class
