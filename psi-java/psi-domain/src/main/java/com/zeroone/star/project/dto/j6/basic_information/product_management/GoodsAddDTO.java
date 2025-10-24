@@ -57,6 +57,10 @@ public class GoodsAddDTO {
     @ApiModelProperty(value = "存放位置", example = "A区01货架")
     private String location;
 
+    @ApiModelProperty(value = "库存",example = "30")
+    @NotNull(message = "库存不能为空")
+    private BigDecimal stock;
+
     @ApiModelProperty(value = "商品类型", example = "1")
     private Integer type;
 

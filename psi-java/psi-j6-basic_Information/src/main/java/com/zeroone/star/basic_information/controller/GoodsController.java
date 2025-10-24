@@ -85,8 +85,11 @@ public class GoodsController implements GoodsApis {
     @ApiOperation(value = "新增商品")
     @Override
     public JsonVO<String> addGoods(@Validated @RequestBody GoodsAddDTO goods) {
+        goods.toString();
         Goods entity = msGoodsMapper.addDtoToGoods(goods);
         if (goodsService.save(entity)) {
+            // 生成ID
+            entity.setId("goods_" + System.currentTimeMillis() + "_" + (int)(Math.random() * 1000));
             return JsonVO.success(entity.getId());
         }
         return JsonVO.fail(null);

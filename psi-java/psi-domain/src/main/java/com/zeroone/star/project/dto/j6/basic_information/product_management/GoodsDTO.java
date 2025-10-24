@@ -6,7 +6,6 @@ import lombok.Data;
 import lombok.EqualsAndHashCode;
 
 import javax.validation.constraints.NotBlank;
-import java.math.BigDecimal;
 
 /**
  * 描述：商品数据传输对象
@@ -23,8 +22,6 @@ public class GoodsDTO extends GoodsAddDTO {
     @NotBlank(message = "商品ID不能为空")
     private String id;
 
-    @ApiModelProperty(value = "库存数量", example = "100.00")
-    private BigDecimal stock;
 
     @ApiModelProperty(value = "分类名称", example = "电子产品")
     private String categoryName;
