@@ -87,6 +87,12 @@ public class GoodsController implements GoodsApis {
     public JsonVO<String> addGoods(@Validated @RequestBody GoodsAddDTO goods) {
         goods.toString();
         Goods entity = msGoodsMapper.addDtoToGoods(goods);
+        // 生成ID
+        entity.setId("goods_" + System.currentTimeMillis() + "_" + (int)(Math.random() * 1000));
+        // 设置默认库存为0
+        if (entity.getStock() == null) {
+            entity.setStock(java.math.BigDecimal.ZERO);
+        }
         if (goodsService.save(entity)) {
             // 生成ID
             entity.setId("goods_" + System.currentTimeMillis() + "_" + (int)(Math.random() * 1000));
